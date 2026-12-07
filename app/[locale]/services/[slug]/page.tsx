@@ -13,7 +13,7 @@ import {
 } from "@/components/sections/service/ServiceSections";
 import JsonLd from "@/components/seo/JsonLd";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
-import { isLocale, localizedAlternates } from "@/lib/seo";
+import { isLocale, pageSeo } from "@/lib/seo";
 import { SERVICE_PAGE_LABELS, SERVICE_PAGES } from "@/lib/servicePages";
 import { setRequestLocale } from "next-intl/server";
 
@@ -32,7 +32,7 @@ export async function generateMetadata(
   return {
     title: page.metaTitle,
     description: page.metaDescription,
-    alternates: localizedAlternates(safeLocale, `/services/${slug}`),
+    ...pageSeo(safeLocale, `/services/${slug}`),
   };
 }
 

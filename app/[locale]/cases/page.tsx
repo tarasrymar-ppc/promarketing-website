@@ -5,7 +5,7 @@ import { Link } from "@/i18n/navigation";
 import { ArrowRight } from "lucide-react";
 import JsonLd from "@/components/seo/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
-import { isLocale, localizedAlternates } from "@/lib/seo";
+import { isLocale, pageSeo } from "@/lib/seo";
 import PageTitle from "@/components/common/PageTitle";
 import { setRequestLocale } from "next-intl/server";
 
@@ -56,7 +56,7 @@ export async function generateMetadata({
   return {
     title: meta[safeLocale].title,
     description: meta[safeLocale].description,
-    alternates: localizedAlternates(safeLocale, "/cases"),
+    ...pageSeo(safeLocale, "/cases"),
   };
 }
 

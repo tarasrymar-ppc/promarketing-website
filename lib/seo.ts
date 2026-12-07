@@ -35,3 +35,31 @@ export function localizedLanguages(path = ""): Record<string, string> {
     "x-default": localizedUrl(DEFAULT_LOCALE, path),
   };
 }
+
+// Shared Open Graph defaults. Next.js replaces (not merges) a parent's
+// openGraph when a page sets its own, so every page spreads these in.
+export function baseOpenGraph(locale: Locale) {
+  return {
+    siteName: "PRO Marketing#",
+    locale: locale === "uk" ? "uk_UA" : "en_US",
+    type: "website" as const,
+    images: [
+      { url: "/og-image.png", width: 1200, height: 630, alt: "PRO Marketing#" },
+    ],
+  };
+}
+
+// canonical + hreflang + og:url (equal to the canonical) for one page.
+export function pageSeo(
+  locale: Locale,
+  path = ""
+): Pick<Metadata, "alternates" | "openGraph"> {
+  return {
+    alternates: localizedAlternates(locale, path),
+    openGraph: { ...baseOpenGraph(locale), url: localizedUrl(locale, path) },
+  };
+}
+
+// Date the site content was last reviewed; shown as dateModified on the home
+// page. Update it when page content changes.
+export const SITE_UPDATED = "2026-12-07";

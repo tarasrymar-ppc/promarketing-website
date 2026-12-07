@@ -9,7 +9,9 @@ import Partners from "@/components/sections/Partners";
 import Process from "@/components/sections/Process";
 import CTA from "@/components/sections/CTA";
 import Footer from "@/components/layout/Footer";
-import { isLocale, localizedAlternates } from "@/lib/seo";
+import JsonLd from "@/components/seo/JsonLd";
+import { homePageSchema } from "@/lib/schema";
+import { isLocale, pageSeo, SITE_UPDATED } from "@/lib/seo";
 import { setRequestLocale } from "next-intl/server";
 
 const meta = {
@@ -36,7 +38,7 @@ export async function generateMetadata({
   return {
     title: { absolute: meta[safeLocale].title },
     description: meta[safeLocale].description,
-    alternates: localizedAlternates(safeLocale),
+    ...pageSeo(safeLocale),
   };
 }
 
@@ -47,8 +49,10 @@ export default async function HomePage({
 }) {
   const { locale: requestLocale } = await params;
   setRequestLocale(requestLocale);
+  const safeLocale = isLocale(requestLocale) ? requestLocale : "uk";
   return (
     <>
+      <JsonLd data={homePageSchema(safeLocale, meta[safeLocale].title, SITE_UPDATED)} />
       <Header />
       <main className="bg-white">
         <Hero />

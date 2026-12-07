@@ -54,7 +54,7 @@ export const SERVICE_PAGES: ServicePages = {
       name: "SEO",
       metaTitle: "Просування сайтів в Ужгороді — SEO під ключ",
       metaDescription:
-        "SEO-просування сайтів в Ужгороді, на Закарпатті та по всій Україні: технічний аудит, семантика, контент і посилання. Вартість просування сайту — після безкоштовного аналізу.",
+        "SEO-просування сайтів в Ужгороді, на Закарпатті та по всій Україні: технічний аудит, семантика, контент і посилання. Ціна після безкоштовного аналізу.",
       h1: "SEO-просування сайтів в Ужгороді та по всій Україні",
       lead: "Просування сайтів у Google для бізнесу в Ужгороді, Мукачеві, на Закарпатті та по всій Україні.",
       sub: "Виправляємо технічні помилки, збираємо запити ваших клієнтів і готуємо сторінки, які на них відповідають. Працюємо на заявки, а не на позиції заради позицій.",
@@ -431,7 +431,7 @@ export const SERVICE_PAGES: ServicePages = {
     },
     en: {
       name: "AEO",
-      metaTitle: "AEO — optimising your site for ChatGPT and AI search",
+      metaTitle: "AEO: site optimisation for ChatGPT and AI search",
       metaDescription:
         "AEO (Answer Engine Optimization): we prepare your site to be cited by ChatGPT, Gemini, Perplexity and Google AI Overviews. PRO Marketing#, Uzhhorod, Ukraine.",
       h1: "AEO: website optimisation for ChatGPT, Gemini and AI search",
@@ -560,9 +560,9 @@ export const SERVICE_PAGES: ServicePages = {
   "tiktok-ads": {
     uk: {
       name: "TikTok Ads",
-      metaTitle: "Реклама в TikTok — налаштування і ведення TikTok Ads",
+      metaTitle: "Реклама в TikTok: налаштування і ведення",
       metaDescription:
-        "Налаштування та ведення реклами в TikTok для бізнесу: стратегія, креативи, піксель, оптимізація. Агентство PRO Marketing#, Ужгород. Вартість — після безкоштовного аналізу.",
+        "Налаштування та ведення реклами в TikTok для бізнесу: стратегія, креативи, піксель, оптимізація. Агентство з Ужгорода, ціна після безкоштовного аналізу.",
       h1: "Налаштування реклами в TikTok в Ужгороді та по всій Україні",
       lead: "Налаштування та ведення реклами в TikTok для бізнесу, якому потрібні охоплення і заявки.",
       sub: "У TikTok продає відео, а не налаштування кабінету. Тому беремо на себе і те, і інше: ідеї для роликів, запуск кампаній і щоденну оптимізацію.",
@@ -685,7 +685,7 @@ export const SERVICE_PAGES: ServicePages = {
     },
     en: {
       name: "TikTok Ads",
-      metaTitle: "TikTok advertising — TikTok Ads setup and management",
+      metaTitle: "TikTok Ads setup and management",
       metaDescription:
         "TikTok Ads setup and management for businesses: strategy, creatives, pixel, optimisation. PRO Marketing#, Uzhhorod, Ukraine. Pricing after a free analysis.",
       h1: "TikTok advertising in Uzhhorod and across Ukraine",
@@ -816,7 +816,7 @@ export const SERVICE_PAGES: ServicePages = {
       name: "Розробка сайтів",
       metaTitle: "Розробка сайтів і лендінгів в Ужгороді",
       metaDescription:
-        "Розробка сайтів та лендінгів під рекламу і SEO: структура, дизайн, тексти, аналітика. Маркетингове агентство PRO Marketing#, Ужгород. Вартість — після безкоштовного аналізу.",
+        "Розробка сайтів та лендінгів під рекламу і SEO: структура, дизайн, тексти, аналітика. Агентство PRO Marketing#, Ужгород. Ціна після безкоштовного аналізу.",
       h1: "Розробка сайтів і лендінгів в Ужгороді та по всій Україні",
       lead: "Розробка сайтів і лендінгів, які приводять заявки, — в Ужгороді та по всій Україні.",
       sub: "Сайт для нас — частина маркетингу, а не окремий проєкт. Проєктуємо його під рекламу та SEO, з якими він працюватиме, і одразу налаштовуємо аналітику.",

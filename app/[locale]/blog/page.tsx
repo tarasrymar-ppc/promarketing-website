@@ -10,7 +10,7 @@ import { BLOG_EXTRAS } from "@/lib/blogExtras";
 import JsonLd from "@/components/seo/JsonLd";
 import { BLOG_LABELS, BLOG_POSTS, BLOG_SLUGS } from "@/lib/blogPosts";
 import { breadcrumbSchema, itemListSchema } from "@/lib/schema";
-import { isLocale, localizedAlternates } from "@/lib/seo";
+import { isLocale, pageSeo } from "@/lib/seo";
 import { setRequestLocale } from "next-intl/server";
 
 type Params = Promise<{ locale: string }>;
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   return {
     title: labels.indexMetaTitle,
     description: labels.indexMetaDescription,
-    alternates: localizedAlternates(safeLocale, "/blog"),
+    ...pageSeo(safeLocale, "/blog"),
   };
 }
 

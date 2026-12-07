@@ -14,19 +14,19 @@ import Clients from "@/components/sections/Clients";
 import JsonLd from "@/components/seo/JsonLd";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
 import { metaAdsFaq } from "@/lib/serviceFaq";
-import { isLocale, localizedAlternates } from "@/lib/seo";
+import { isLocale, pageSeo } from "@/lib/seo";
 import { setRequestLocale } from "next-intl/server";
 
 const meta = {
   uk: {
-    title: "Таргетована реклама в Ужгороді — Meta Ads від 15 000 грн/міс",
+    title: "Таргетована реклама Ужгород: від 15 000 грн/міс",
     description:
-      "Таргетована реклама у Facebook та Instagram. Від 15 000 грн/міс, перші заявки в день запуску, без обов'язкового контракту. Ретаргетинг, Lookalike аудиторії, два майданчики в одному кабінеті.",
+      "Таргетована реклама у Facebook та Instagram від 15 000 грн/міс: перші заявки в день запуску, без обов'язкового контракту, ретаргетинг і Lookalike.",
   },
   en: {
-    title: "Meta Ads: Facebook & Instagram from UAH 15,000/mo",
+    title: "Facebook & Instagram ads from UAH 15,000/mo",
     description:
-      "Targeted advertising on Facebook and Instagram. From UAH 15,000/mo, first leads on launch day, no mandatory contract. Retargeting, Lookalike audiences, two platforms in one account.",
+      "Targeted ads on Facebook and Instagram from UAH 15,000/mo: first leads on launch day, no mandatory contract, retargeting and Lookalike audiences.",
   },
 } as const;
 
@@ -41,7 +41,7 @@ export async function generateMetadata({
   return {
     title: meta[safeLocale].title,
     description: meta[safeLocale].description,
-    alternates: localizedAlternates(safeLocale, "/services/meta-ads"),
+    ...pageSeo(safeLocale, "/services/meta-ads"),
   };
 }
 

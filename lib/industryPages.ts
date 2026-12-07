@@ -30,9 +30,9 @@ export const INDUSTRY_LABELS = {
     indexName: "Галузі",
     indexTitle: "Маркетинг для вашої галузі",
     indexKeyword: "Реклама та маркетинг для стоматологій, медичних центрів, інтернет-магазинів, готелів, ресторанів, нерухомості, автобізнесу, освіти та салонів краси",
-    indexMetaTitle: "Маркетинг для галузей: медицина, e-commerce, готелі, ресторани, авто",
+    indexMetaTitle: "Маркетинг для галузей: клініки, готелі, магазини",
     indexMetaDescription:
-      "Реклама Google Ads, Meta Ads і SMM під конкретну нішу: стоматології, медичні центри, інтернет-магазини, готелі Закарпаття, ресторани, нерухомість, автобізнес, освіта, салони краси. PRO Marketing#, Ужгород.",
+      "Google Ads, Meta Ads і SMM під вашу нішу: клініки, інтернет-магазини, готелі Закарпаття, ресторани, нерухомість, автобізнес, освіта, салони краси.",
     indexLead: "Кожна ніша має свої запити, сезонність і правила реклами. Ось галузі, для яких ми розписали підхід детально.",
     challengesEyebrow: "Виклики ніші",
     relatedServices: "Послуги",
@@ -44,9 +44,9 @@ export const INDUSTRY_LABELS = {
     indexName: "Industries",
     indexTitle: "Marketing for your industry",
     indexKeyword: "Advertising and marketing for dental clinics, medical centres, online stores, hotels, restaurants, real estate, auto, education and beauty salons",
-    indexMetaTitle: "Industry marketing: medical, e-commerce, hotels, restaurants, auto",
+    indexMetaTitle: "Industry marketing: clinics, e-commerce, hotels",
     indexMetaDescription:
-      "Google Ads, Meta Ads and SMM built for a specific niche: dental and medical clinics, online stores, Zakarpattia hotels, restaurants, real estate, auto, education, beauty salons. PRO Marketing#, Uzhhorod.",
+      "Google Ads, Meta Ads and SMM for your niche: clinics, online stores, Zakarpattia hotels, restaurants, real estate, auto, education, beauty salons.",
     indexLead: "Every niche has its own search queries, seasonality and ad rules. These are the industries we've described in detail.",
     challengesEyebrow: "Niche challenges",
     relatedServices: "Services",
@@ -202,7 +202,7 @@ export const INDUSTRY_PAGES: Record<string, IndustryPage> = {
         title: "Dental clinic advertising",
         text: "Google Ads and Instagram that bring patients to specific treatments: implants, orthodontics, general care.",
       },
-      metaTitle: "Dental clinic advertising: Google Ads and Meta Ads",
+      metaTitle: "Dental clinic advertising: Google and Meta Ads",
       metaDescription:
         "Google and Instagram ads for dental clinics that bring booked appointments, not just clicks. Uzhhorod, Zakarpattia and all of Ukraine. Google Ads from UAH 10,000/mo.",
       h1: "Advertising for dental clinics in Uzhhorod and across Ukraine",
@@ -286,7 +286,7 @@ export const INDUSTRY_PAGES: Record<string, IndustryPage> = {
         title: "Google Ads для інтернет-магазинів",
         text: "Shopping, Performance Max і пошук з відстеженням продажів і ROAS.",
       },
-      metaTitle: "Google Ads для інтернет-магазину: Shopping і Performance Max",
+      metaTitle: "Google Ads для інтернет-магазину: Shopping, PMax",
       metaDescription:
         "Налаштування Google Ads для інтернет-магазину: Merchant Center, Shopping, Performance Max, відстеження продажів і ROAS. По всій Україні, ведення від 10 000 грн/міс.",
       h1: "Google Ads для інтернет-магазинів по всій Україні",
@@ -351,7 +351,7 @@ export const INDUSTRY_PAGES: Record<string, IndustryPage> = {
         title: "Google Ads for online stores",
         text: "Shopping, Performance Max and search with sales and ROAS tracking.",
       },
-      metaTitle: "Google Ads for online stores: Shopping and Performance Max",
+      metaTitle: "Google Ads for online stores: Shopping, PMax",
       metaDescription:
         "Google Ads for online stores: Merchant Center, Shopping, Performance Max, sales and ROAS tracking. Across Ukraine, management from UAH 10,000/mo.",
       h1: "Google Ads for online stores across Ukraine",
@@ -421,7 +421,7 @@ export const INDUSTRY_PAGES: Record<string, IndustryPage> = {
       },
       metaTitle: "Маркетинг для готелів і садиб Закарпаття",
       metaDescription:
-        "Реклама і SMM для готелів, садиб і комплексів з чанами на Закарпатті: прямі бронювання з Google, карт та Instagram. Агенція з Ужгорода, Google Ads від 10 000 грн/міс.",
+        "Реклама і SMM для готелів, садиб і комплексів з чанами на Закарпатті: прямі бронювання з Google, карт та Instagram. Google Ads від 10 000 грн/міс.",
       h1: "Маркетинг і реклама для готелів, садиб і комплексів з чанами на Закарпатті",
       lead: "Допомагаємо готелям Закарпаття отримувати більше прямих бронювань — без зайвих комісій посередникам.",
       sub: "Google Ads за запитами гостей, Бізнес-профіль і карти, Instagram із сезонними пропозиціями, сайт з бронюванням. Ми з Ужгорода і знаємо, як і коли їдуть на Закарпаття.",
@@ -484,9 +484,9 @@ export const INDUSTRY_PAGES: Record<string, IndustryPage> = {
         title: "Marketing for Zakarpattia hotels",
         text: "Direct bookings for hotels, guesthouses and hot-tub resorts through Google, maps and Instagram.",
       },
-      metaTitle: "Marketing for hotels and guesthouses in Zakarpattia",
+      metaTitle: "Hotel and guesthouse marketing in Zakarpattia",
       metaDescription:
-        "Ads and SMM for hotels, guesthouses and hot-tub resorts in Zakarpattia: direct bookings from Google, maps and Instagram. Agency from Uzhhorod, Google Ads from UAH 10,000/mo.",
+        "Ads and SMM for hotels, guesthouses and hot-tub resorts in Zakarpattia: direct bookings from Google, maps and Instagram. Google Ads from UAH 10,000/mo.",
       h1: "Marketing and advertising for hotels, guesthouses and hot-tub resorts in Zakarpattia",
       lead: "We help Zakarpattia hotels get more direct bookings, with fewer commissions paid to middlemen.",
       sub: "Google Ads for guests' searches, Business Profile and maps, Instagram with seasonal offers, a website with booking. We're from Uzhhorod and know how and when people travel to Zakarpattia.",
@@ -552,7 +552,7 @@ export const INDUSTRY_PAGES: Record<string, IndustryPage> = {
         title: "Реклама нерухомості",
         text: "Ліди для забудовників, ЖК і агентств нерухомості з Meta Ads і Google Ads.",
       },
-      metaTitle: "Реклама нерухомості: ліди для забудовників, ЖК і агентств",
+      metaTitle: "Реклама нерухомості: ліди для забудовників",
       metaDescription:
         "Реклама житлових комплексів і нерухомості в Meta Ads і Google Ads: кваліфіковані ліди, лендінги, передача заявок у CRM. Ужгород і вся Україна.",
       h1: "Реклама для забудовників, ЖК і агентств нерухомості в Ужгороді та по Україні",
@@ -616,7 +616,7 @@ export const INDUSTRY_PAGES: Record<string, IndustryPage> = {
         title: "Real estate advertising",
         text: "Leads for developers, residential complexes and agencies from Meta Ads and Google Ads.",
       },
-      metaTitle: "Real estate advertising: leads for developers and agencies",
+      metaTitle: "Real estate advertising for developers",
       metaDescription:
         "Meta Ads and Google Ads for residential complexes and real estate: qualified leads, landing pages, leads sent to your CRM. Uzhhorod and all of Ukraine.",
       h1: "Advertising for developers, residential complexes and real estate agencies in Uzhhorod and Ukraine",
@@ -685,7 +685,7 @@ export const INDUSTRY_PAGES: Record<string, IndustryPage> = {
       },
       metaTitle: "Реклама для салону краси в Instagram і Google",
       metaDescription:
-        "SMM і таргетована реклама для салонів краси, барбершопів і косметологів: записи з Instagram, Facebook і карт Google. Ужгород і вся Україна. SMM + таргет від 35 000 грн/міс.",
+        "SMM і таргетована реклама для салонів краси, барбершопів і косметологів: записи з Instagram, Facebook і карт Google. SMM + таргет від 35 000 грн/міс.",
       h1: "Реклама і SMM для салонів краси, барбершопів і косметологів",
       lead: "Робимо так, щоб Instagram салону приводив записи, а не лише лайки.",
       sub: "Контент, який показує роботу майстрів, таргетована реклама на ваш район, доглянутий профіль на картах і зрозумілий облік записів.",
@@ -749,7 +749,7 @@ export const INDUSTRY_PAGES: Record<string, IndustryPage> = {
       },
       metaTitle: "Beauty salon advertising on Instagram and Google",
       metaDescription:
-        "SMM and targeted ads for beauty salons, barbershops and cosmetologists: bookings from Instagram, Facebook and Google Maps. Uzhhorod and all of Ukraine. SMM + ads from UAH 35,000/mo.",
+        "SMM and targeted ads for beauty salons, barbershops and cosmetologists: bookings from Instagram, Facebook and Google Maps. From UAH 35,000/mo.",
       h1: "Advertising and SMM for beauty salons, barbershops and cosmetologists",
       lead: "We make a salon's Instagram bring bookings, not just likes.",
       sub: "Content that shows the stylists' work, targeted ads for your area, a well-kept maps profile and clear booking tracking.",
@@ -814,9 +814,9 @@ export const INDUSTRY_PAGES: Record<string, IndustryPage> = {
         title: "Реклама для медичних центрів",
         text: "Google Ads, SEO і карти для клінік, діагностичних центрів і приватних лікарів: записи на прийом за напрямками.",
       },
-      metaTitle: "Реклама медичного центру: Google Ads, SEO і карти",
+      metaTitle: "Реклама медичного центру: Google Ads і SEO",
       metaDescription:
-        "Реклама і просування медичних центрів, клінік і приватних лікарів: записи на прийом з Google, карт та Instagram з урахуванням правил медичної реклами. Ужгород і вся Україна.",
+        "Реклама і просування медичних центрів, клінік і приватних лікарів: записи на прийом з Google, карт та Instagram з урахуванням правил медичної реклами.",
       h1: "Реклама і просування медичних центрів, клінік і приватних лікарів",
       lead: "Приводимо пацієнтів у медичний центр за конкретними напрямками: від консультацій лікарів до діагностики й аналізів.",
       sub: "Кампанії за спеціалізаціями, сторінки лікарів і послуг, які знаходить Google, доглянутий профіль на картах і облік дзвінків. З урахуванням правил медичної реклами.",
@@ -877,9 +877,9 @@ export const INDUSTRY_PAGES: Record<string, IndustryPage> = {
         title: "Medical clinic advertising",
         text: "Google Ads, SEO and maps for clinics, diagnostic centres and private doctors: appointments by specialty.",
       },
-      metaTitle: "Medical clinic advertising: Google Ads, SEO and maps",
+      metaTitle: "Medical clinic advertising: Google Ads and SEO",
       metaDescription:
-        "Advertising and SEO for medical centres, clinics and private doctors: appointments from Google, maps and Instagram within healthcare ad rules. Uzhhorod and all of Ukraine.",
+        "Advertising and SEO for medical centres, clinics and private doctors: appointments from Google, maps and Instagram within healthcare ad rules.",
       h1: "Advertising and SEO for medical centres, clinics and private doctors",
       lead: "We bring patients to medical centres for specific specialties, from doctor consultations to diagnostics and lab tests.",
       sub: "Campaigns by specialty, doctor and service pages that Google can find, a well-kept maps profile and call tracking, all within healthcare ad rules.",
@@ -943,9 +943,9 @@ export const INDUSTRY_PAGES: Record<string, IndustryPage> = {
         title: "Маркетинг для ресторанів і кафе",
         text: "Instagram, карти Google і таргет для ресторанів, кафе, кав'ярень і доставки їжі.",
       },
-      metaTitle: "Маркетинг для ресторану і кафе: Instagram, карти, таргет",
+      metaTitle: "Маркетинг для ресторану і кафе: SMM і карти",
       metaDescription:
-        "SMM, таргетована реклама і карти Google для ресторанів, кафе і доставки їжі: більше гостей і замовлень. Ужгород, Закарпаття і вся Україна. SMM + таргет від 35 000 грн/міс.",
+        "SMM, таргетована реклама і карти Google для ресторанів, кафе і доставки їжі: більше гостей і замовлень. Ужгород і Закарпаття. Від 35 000 грн/міс.",
       h1: "Маркетинг і реклама для ресторанів, кафе і доставки їжі",
       lead: "Робимо так, щоб ресторан знаходили на картах, хотіли відвідати після Instagram і поверталися знову.",
       sub: "Апетитний контент, реклама на людей поруч, доглянутий профіль у Google з меню й відгуками, акції на тихі дні і облік бронювань та замовлень.",
@@ -1006,9 +1006,9 @@ export const INDUSTRY_PAGES: Record<string, IndustryPage> = {
         title: "Marketing for restaurants and cafés",
         text: "Instagram, Google Maps and targeted ads for restaurants, cafés, coffee shops and food delivery.",
       },
-      metaTitle: "Restaurant and café marketing: Instagram, maps, ads",
+      metaTitle: "Restaurant and café marketing: SMM and maps",
       metaDescription:
-        "SMM, targeted ads and Google Maps for restaurants, cafés and food delivery: more guests and orders. Uzhhorod, Zakarpattia and all of Ukraine. SMM + ads from UAH 35,000/mo.",
+        "SMM, targeted ads and Google Maps for restaurants, cafés and food delivery: more guests and orders. Uzhhorod and Zakarpattia. From UAH 35,000/mo.",
       h1: "Marketing and advertising for restaurants, cafés and food delivery",
       lead: "We make restaurants easy to find on maps, tempting on Instagram, and worth coming back to.",
       sub: "Appetising content, ads for people nearby, a Google profile with menu and reviews, offers for quiet days, and tracking of bookings and orders.",
@@ -1137,7 +1137,7 @@ export const INDUSTRY_PAGES: Record<string, IndustryPage> = {
       },
       metaTitle: "Advertising for car repair shops and dealerships",
       metaDescription:
-        "Google Ads, maps and targeted ads for car repair shops, tyre services, dealerships and parts stores: calls and bookings, not just clicks. Uzhhorod and all of Ukraine.",
+        "Google Ads, maps and targeted ads for car repair shops, tyre services, dealerships and parts stores: calls and bookings. Uzhhorod and all of Ukraine.",
       h1: "Advertising for car repair shops, tyre services, dealerships and parts stores",
       lead: "We bring customers to repair shops and dealerships from Google and maps when they're already looking for repairs, tyres or a car.",
       sub: "Search ads by service and car make, a well-kept maps profile, Shopping for parts, Meta Ads for dealerships and call tracking.",
@@ -1201,7 +1201,7 @@ export const INDUSTRY_PAGES: Record<string, IndustryPage> = {
         title: "Реклама для курсів і шкіл",
         text: "Набір учнів для мовних шкіл, курсів, дитячих центрів і приватних шкіл через Meta Ads, Google і TikTok.",
       },
-      metaTitle: "Реклама для курсів, мовних шкіл і освітніх центрів",
+      metaTitle: "Реклама для курсів і мовних шкіл",
       metaDescription:
         "Реклама для мовних шкіл, онлайн-курсів, дитячих центрів і приватних шкіл: заявки на пробні заняття з Meta Ads, Google Ads і TikTok. Ужгород і вся Україна.",
       h1: "Реклама для курсів, мовних шкіл, дитячих центрів і приватних шкіл",
@@ -1264,7 +1264,7 @@ export const INDUSTRY_PAGES: Record<string, IndustryPage> = {
         title: "Advertising for courses and schools",
         text: "Student enrolment for language schools, courses, kids' centres and private schools through Meta Ads, Google and TikTok.",
       },
-      metaTitle: "Advertising for courses, language schools and learning centres",
+      metaTitle: "Advertising for courses and language schools",
       metaDescription:
         "Ads for language schools, online courses, kids' centres and private schools: trial lesson sign-ups from Meta Ads, Google Ads and TikTok. Uzhhorod and all of Ukraine.",
       h1: "Advertising for courses, language schools, kids' centres and private schools",

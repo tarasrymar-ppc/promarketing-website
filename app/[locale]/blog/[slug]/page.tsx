@@ -12,8 +12,8 @@ import { blogCover } from "@/lib/blogCovers";
 import { BLOG_EXTRAS, BLOG_EXTRA_LABELS } from "@/lib/blogExtras";
 import { BLOG_LABELS, BLOG_POSTS, SERVICE_LINK_NAMES } from "@/lib/blogPosts";
 import { INDUSTRY_PAGES } from "@/lib/industryPages";
-import { articleSchema, breadcrumbSchema, faqSchema } from "@/lib/schema";
-import { isLocale, localizedAlternates } from "@/lib/seo";
+import { articleSchema, AUTHOR, breadcrumbSchema, faqSchema } from "@/lib/schema";
+import { baseOpenGraph, isLocale, localizedUrl, pageSeo } from "@/lib/seo";
 import { setRequestLocale } from "next-intl/server";
 
 type Params = Promise<{ locale: string; slug: string }>;
@@ -34,8 +34,10 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   return {
     title: content.metaTitle,
     description: content.description,
-    alternates: localizedAlternates(safeLocale, `/blog/${slug}`),
+    ...pageSeo(safeLocale, `/blog/${slug}`),
     openGraph: {
+      ...baseOpenGraph(safeLocale),
+      url: localizedUrl(safeLocale, `/blog/${slug}`),
       type: "article",
       title: content.metaTitle,
       description: content.description,
@@ -65,6 +67,14 @@ export default async function BlogPostPage({ params }: { params: Params }) {
     month: "long",
     year: "numeric",
   }).format(new Date(post.datePublished));
+  const updatedDate = post.dateModified
+    ? new Intl.DateTimeFormat(safeLocale === "uk" ? "uk-UA" : "en-GB", {
+        day: "numeric",
+        month: "long",
+        year: "numeric",
+      }).format(new Date(post.dateModified))
+    : null;
+  const mainService = post.relatedServices[0];
 
   return (
     <>
@@ -113,7 +123,18 @@ export default async function BlogPostPage({ params }: { params: Params }) {
                   {content.readingMinutes} {labels.minutes}
                 </span>
                 <span className="w-1 h-1 rounded-full bg-[#E5202E]" />
-                <span>PRO Marketing#</span>
+                <span>
+                  {labels.author}: {AUTHOR[safeLocale].name}, PRO Marketing#
+                </span>
+                {post.dateModified && post.dateModified !== post.datePublished && (
+                  <>
+                    <span className="w-1 h-1 rounded-full bg-[#E5202E]" />
+                    <span>
+                      {labels.updated}{" "}
+                      <time dateTime={post.dateModified}>{updatedDate}</time>
+                    </span>
+                  </>
+                )}
               </p>
               </div>
               {extra && (
@@ -134,6 +155,17 @@ export default async function BlogPostPage({ params }: { params: Params }) {
                 <p className="text-lg md:text-xl font-medium text-[#0D0D0D] leading-relaxed">
                   {content.summary}
                 </p>
+                {mainService && SERVICE_LINK_NAMES[mainService] && (
+                  <p className="mt-5 text-base text-[#3D3D3D]">
+                    {labels.serviceLead}{" "}
+                    <Link
+                      href={mainService}
+                      className="font-semibold text-[#E5202E] underline underline-offset-4 hover:no-underline"
+                    >
+                      {SERVICE_LINK_NAMES[mainService][safeLocale]}
+                    </Link>
+                  </p>
+                )}
               </section>
 
               {/* Table of contents (mobile and tablet) */}

@@ -142,7 +142,7 @@ export default function CTA() {
                 <input
                   type="text"
                   name="website"
-                  value={honeypot}
+                  aria-label="Website" value={honeypot}
                   onChange={(e) => setHoneypot(e.target.value)}
                   tabIndex={-1}
                   autoComplete="off"
@@ -155,6 +155,7 @@ export default function CTA() {
                   <input
                     type="text"
                     placeholder={t("name_placeholder")}
+                    aria-label={t("name_placeholder")} autoComplete="name"
                     value={name}
                     onChange={(e) => {
                       setName(e.target.value);
@@ -176,6 +177,7 @@ export default function CTA() {
                   <input
                     type="tel"
                     placeholder={t("phone_placeholder")}
+                    aria-label={locale === "en" ? "Phone" : "Телефон"} autoComplete="tel"
                     value={phone}
                     onChange={(e) => {
                       setPhone(e.target.value);

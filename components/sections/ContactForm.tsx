@@ -206,7 +206,7 @@ export default function ContactForm() {
             <input
               type="text"
               name="website"
-              value={honeypot}
+              aria-label="Website" value={honeypot}
               onChange={(e) => setHoneypot(e.target.value)}
               tabIndex={-1}
               autoComplete="off"
@@ -222,6 +222,7 @@ export default function ContactForm() {
               <input
                 type="text"
                 placeholder={t("name_placeholder")}
+                aria-label={t("name_label")} autoComplete="name"
                 value={name}
                 onChange={(e) => {
                   setName(e.target.value);
@@ -240,6 +241,7 @@ export default function ContactForm() {
               <input
                 type="tel"
                 placeholder={t("phone_placeholder")}
+                aria-label={t("phone_label_field")} autoComplete="tel"
                 value={phone}
                 suppressHydrationWarning
                 onChange={(e) => {
@@ -258,6 +260,7 @@ export default function ContactForm() {
               </label>
               <textarea
                 placeholder={t("message_placeholder")}
+                aria-label={t("message_label")}
                 value={message}
                 rows={3}
                 onChange={(e) => {

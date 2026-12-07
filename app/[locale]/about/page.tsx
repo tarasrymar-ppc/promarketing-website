@@ -9,7 +9,7 @@ import CTA from "@/components/sections/CTA";
 import { getLocale, setRequestLocale } from "next-intl/server";
 import JsonLd from "@/components/seo/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
-import { isLocale, localizedAlternates } from "@/lib/seo";
+import { isLocale, pageSeo } from "@/lib/seo";
 
 const meta = {
   uk: {
@@ -35,7 +35,7 @@ export async function generateMetadata({
   return {
     title: meta[safeLocale].title,
     description: meta[safeLocale].description,
-    alternates: localizedAlternates(safeLocale, "/about"),
+    ...pageSeo(safeLocale, "/about"),
   };
 }
 

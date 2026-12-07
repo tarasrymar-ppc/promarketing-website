@@ -19,7 +19,7 @@ import JsonLd from "@/components/seo/JsonLd";
 import { BLOG_POSTS, SERVICE_LINK_NAMES } from "@/lib/blogPosts";
 import { INDUSTRY_LABELS, INDUSTRY_PAGES } from "@/lib/industryPages";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
-import { isLocale, localizedAlternates } from "@/lib/seo";
+import { isLocale, pageSeo } from "@/lib/seo";
 import { SERVICE_PAGE_LABELS } from "@/lib/servicePages";
 import { setRequestLocale } from "next-intl/server";
 
@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   return {
     title: page.metaTitle,
     description: page.metaDescription,
-    alternates: localizedAlternates(safeLocale, `/industries/${slug}`),
+    ...pageSeo(safeLocale, `/industries/${slug}`),
   };
 }
 

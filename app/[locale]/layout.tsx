@@ -13,7 +13,7 @@ import MobileCTABar from "@/components/layout/MobileCTABar";
 import JsonLd from "@/components/seo/JsonLd";
 import { routing } from "@/i18n/routing";
 import { siteGraphSchema } from "@/lib/schema";
-import { isLocale, localizedAlternates, SITE_URL } from "@/lib/seo";
+import { baseOpenGraph, isLocale, localizedAlternates, localizedUrl, SITE_URL } from "@/lib/seo";
 import "../globals.css";
 
 const CONSENT_MARKER_SCRIPT = `try{var v=localStorage.getItem("pm_cookie_consent_v1");if(v==="accepted"||v==="rejected")document.documentElement.setAttribute("data-pm-consent",v)}catch(e){}`;
@@ -53,19 +53,7 @@ export async function generateMetadata({
     description: meta[safeLocale].description,
     metadataBase: new URL(SITE_URL),
     alternates: localizedAlternates(safeLocale),
-    openGraph: {
-      siteName: "PRO Marketing#",
-      locale: safeLocale === "uk" ? "uk_UA" : "en_US",
-      type: "website",
-      images: [
-        {
-          url: "/og-image.png",
-          width: 1200,
-          height: 630,
-          alt: "PRO Marketing#",
-        },
-      ],
-    },
+    openGraph: { ...baseOpenGraph(safeLocale), url: localizedUrl(safeLocale) },
     twitter: {
       card: "summary_large_image",
       images: ["/og-image.png"],

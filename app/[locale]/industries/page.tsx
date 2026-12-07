@@ -6,7 +6,7 @@ import { CardGrid } from "@/components/sections/industry/IndustrySections";
 import JsonLd from "@/components/seo/JsonLd";
 import { INDUSTRY_LABELS, INDUSTRY_PAGES, INDUSTRY_SLUGS } from "@/lib/industryPages";
 import { breadcrumbSchema, itemListSchema } from "@/lib/schema";
-import { isLocale, localizedAlternates } from "@/lib/seo";
+import { isLocale, pageSeo } from "@/lib/seo";
 import { setRequestLocale } from "next-intl/server";
 
 type Params = Promise<{ locale: string }>;
@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   return {
     title: labels.indexMetaTitle,
     description: labels.indexMetaDescription,
-    alternates: localizedAlternates(safeLocale, "/industries"),
+    ...pageSeo(safeLocale, "/industries"),
   };
 }
 

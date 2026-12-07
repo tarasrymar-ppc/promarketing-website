@@ -50,11 +50,14 @@ export const BLOG_LABELS = {
     ctaText: "Проведемо безкоштовний аналіз ніші і скажемо, з чого почати.",
     ctaButton: "Отримати консультацію",
     read: "Читати",
+    serviceLead: "Потрібна допомога з цим? Послуга:",
+    author: "Автор",
+    updated: "Оновлено",
   },
   en: {
     name: "Blog",
     indexKeyword: "Articles on Google Ads, Meta Ads, TikTok, SMM, SEO and AI search: prices, timelines, advice",
-    indexMetaTitle: "Blog on advertising, SEO and marketing for business",
+    indexMetaTitle: "Marketing, ads and SEO blog for business",
     indexMetaDescription:
       "Answers to business owners' questions: how much Google Ads costs, Meta Ads or Google Ads, how long SEO takes, what AEO is.",
     indexLead: "We write about what clients ask us most: prices, timelines, and how not to waste the budget.",
@@ -69,6 +72,9 @@ export const BLOG_LABELS = {
     ctaText: "We'll run a free niche analysis and tell you where to start.",
     ctaButton: "Get a consultation",
     read: "Read",
+    serviceLead: "Need help with this? Service:",
+    author: "Author",
+    updated: "Updated",
   },
 } as const;
 
@@ -80,9 +86,9 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
     relatedIndustries: ["online-stores", "dental-clinics"],
     uk: {
       title: "Скільки коштує реклама в Google у 2026 році",
-      metaTitle: "Скільки коштує реклама в Google у 2026 році: бюджет і ведення",
+      metaTitle: "Скільки коштує реклама в Google у 2026 році",
       description:
-        "З чого складається вартість Google Ads у 2026 році, від чого залежить ціна кліка, як порахувати рекламний бюджет під потрібну кількість заявок і скільки коштує ведення.",
+        "З чого складається вартість Google Ads у 2026 році, від чого залежить ціна кліка, як порахувати бюджет під потрібну кількість заявок і скільки коштує ведення.",
       summary:
         "Вартість реклами в Google складається з двох частин: рекламного бюджету, який ви платите напряму Google, і оплати роботи спеціаліста чи агенції. У PRO Marketing# ведення Google Ads коштує від 10 000 грн на місяць, а рекомендований мінімальний рекламний бюджет — від 15 000 грн на місяць. Ціна кліка залежить від ніші, міста і конкуренції, тому бюджет найкраще рахувати від потрібної кількості заявок.",
       readingMinutes: 6,
@@ -150,7 +156,7 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
     },
     en: {
       title: "How much does Google advertising cost in 2026",
-      metaTitle: "How much does Google Ads cost in 2026: budget and management",
+      metaTitle: "Google Ads cost in 2026: budget and management",
       description:
         "What Google Ads costs are made of in 2026, what drives cost per click, how to calculate an ad budget from the number of leads you need, and what management costs.",
       summary:
@@ -225,7 +231,7 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
     relatedIndustries: ["beauty-salons", "real-estate", "hotels-zakarpattia"],
     uk: {
       title: "Meta Ads чи Google Ads: що обрати для бізнесу",
-      metaTitle: "Meta Ads чи Google Ads: що краще для вашого бізнесу",
+      metaTitle: "Meta Ads чи Google Ads: що краще для бізнесу",
       description:
         "Чим відрізняється реклама в Google від реклами у Facebook та Instagram, коли обирати кожен канал, скільки коштує ведення і чи варто запускати обидва одночасно.",
       summary:
@@ -293,7 +299,7 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
     },
     en: {
       title: "Meta Ads or Google Ads: which to choose for your business",
-      metaTitle: "Meta Ads vs Google Ads: which is better for your business",
+      metaTitle: "Meta Ads vs Google Ads: which is better",
       description:
         "How Google advertising differs from Facebook and Instagram ads, when to choose each channel, what management costs, and whether to run both at once.",
       summary:
@@ -499,9 +505,9 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
     relatedIndustries: ["hotels-zakarpattia", "dental-clinics"],
     uk: {
       title: "Що таке AEO і як потрапити у відповіді ChatGPT та Google AI",
-      metaTitle: "Що таке AEO: як бізнесу потрапити у відповіді ChatGPT і AI-пошуку",
+      metaTitle: "Що таке AEO: як потрапити у відповіді ChatGPT",
       description:
-        "Що таке AEO (Answer Engine Optimization), чим воно відрізняється від SEO, як AI-асистенти обирають, кого згадати у відповіді, і що зробити на сайті, щоб вас рекомендували.",
+        "Що таке AEO (Answer Engine Optimization), чим воно відрізняється від SEO, як AI-асистенти обирають, кого згадати, і що зробити на сайті, щоб вас рекомендували.",
       summary:
         "AEO (Answer Engine Optimization) — це оптимізація сайту і присутності бренду в інтернеті під відповіді AI-асистентів і AI-пошуку: ChatGPT, Gemini, Perplexity, AI-огляди Google. Мета — щоб на питання на кшталт «яке агентство обрати» чи «де зробити імплантацію в Ужгороді» асистент назвав ваш бізнес. Для цього сайт має давати чіткі відповіді на питання клієнтів, мати структуровані дані, а інформація про бізнес має бути однаковою і підтвердженою на різних ресурсах.",
       readingMinutes: 5,
@@ -562,7 +568,7 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
     },
     en: {
       title: "What is AEO and how to appear in ChatGPT and Google AI answers",
-      metaTitle: "What is AEO: how a business gets into ChatGPT and AI search answers",
+      metaTitle: "What is AEO: getting into ChatGPT answers",
       description:
         "What AEO (Answer Engine Optimization) is, how it differs from SEO, how AI assistants choose whom to mention, and what to do on your website to get recommended.",
       summary:
@@ -632,7 +638,7 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
     relatedIndustries: ["real-estate", "beauty-salons"],
     uk: {
       title: "Як обрати маркетингове агентство: 10 питань перед стартом",
-      metaTitle: "Як обрати маркетингове агентство: 10 питань перед договором",
+      metaTitle: "Як обрати маркетингове агентство: 10 питань",
       description:
         "Які питання поставити маркетинговому агентству чи таргетологу до початку співпраці: чий рекламний акаунт, як іде бюджет, які звіти, хто працює над проєктом.",
       summary:
@@ -687,9 +693,9 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
     },
     en: {
       title: "How to choose a marketing agency: 10 questions before you start",
-      metaTitle: "How to choose a marketing agency: 10 questions to ask first",
+      metaTitle: "How to choose a marketing agency: 10 questions",
       description:
-        "Questions to ask a marketing agency or ads specialist before you start: who owns the ad account, how the budget is paid, what reports you get, who works on the project.",
+        "Questions to ask a marketing agency before you start: who owns the ad account, how the budget is paid, what reports you get, who does the work.",
       summary:
         "Before starting with an agency, find out whose name the ad accounts are in, whether the ad budget goes directly to the platform, what numbers the report will show and how often, who exactly will work on the project, whether there's a mandatory contract term, and what counts as a result. An honest agency answers these directly, before you sign.",
       readingMinutes: 4,
@@ -749,9 +755,9 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
     relatedIndustries: ["restaurants", "beauty-salons", "hotels-zakarpattia"],
     uk: {
       title: "Скільки коштує SMM і ведення Instagram для бізнесу",
-      metaTitle: "Скільки коштує SMM і ведення Instagram у 2026 році",
+      metaTitle: "Скільки коштує SMM і ведення Instagram у 2026",
       description:
-        "З чого складається ціна SMM, що має входити в ведення Instagram і Facebook, чому контент без реклами майже не приводить клієнтів і скільки закладати на рекламний бюджет.",
+        "З чого складається ціна SMM, що входить у ведення Instagram і Facebook, чому контент без реклами майже не приводить клієнтів і скільки закладати на рекламу.",
       summary:
         "Ціна SMM залежить від того, що входить у роботу: контент, дизайн, зйомка, реклама, ведення профілю в Google. У PRO Marketing# пакет SMM з таргетованою рекламою коштує від 35 000 грн на місяць; у нього входять Instagram, Facebook, Meta Ads, Google Бізнес-профіль, тексти, дизайн і зйомка. Рекламний бюджет Meta оплачується окремо, рекомендований мінімум — від 10 000 грн на місяць.",
       readingMinutes: 5,
@@ -801,7 +807,7 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
     },
     en: {
       title: "How much does SMM and Instagram management cost",
-      metaTitle: "How much does SMM and Instagram management cost in 2026",
+      metaTitle: "SMM and Instagram management cost in 2026",
       description:
         "What drives the price of SMM, what Instagram and Facebook management should include, why content without ads rarely brings clients, and what ad budget to plan.",
       summary:
@@ -860,7 +866,7 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
     relatedIndustries: ["restaurants", "medical-clinics", "auto"],
     uk: {
       title: "Як налаштувати Google Бізнес-профіль, щоб вас знаходили на картах",
-      metaTitle: "Google Бізнес-профіль: як потрапити в топ на Google Картах",
+      metaTitle: "Google Бізнес-профіль: як потрапити в топ карт",
       description:
         "Покроково: як заповнити Google Бізнес-профіль, які категорії обрати, як працювати з відгуками і фото, щоб бізнес показувався на картах за запитами «поруч».",
       summary:
@@ -916,9 +922,9 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
     },
     en: {
       title: "How to set up a Google Business Profile so people find you on maps",
-      metaTitle: "Google Business Profile: how to rank higher on Google Maps",
+      metaTitle: "Google Business Profile: rank on Google Maps",
       description:
-        "Step by step: how to fill in a Google Business Profile, which categories to choose, and how to handle reviews and photos so your business shows up for “near me” searches.",
+        "How to fill in a Google Business Profile, pick categories and handle reviews and photos so your business shows up for “near me” searches.",
       summary:
         "To appear on Google Maps for searches like “dentist near me” or “tyre service Uzhhorod”, you need a verified, fully completed Google Business Profile: the right primary category, accurate address and hours, services, fresh photos and regular replies to reviews. Ranking depends on relevance to the search, distance to the person, and prominence, meaning reviews, rating and mentions online.",
       readingMinutes: 4,
@@ -979,7 +985,7 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
     relatedIndustries: ["education", "beauty-salons", "restaurants"],
     uk: {
       title: "Чи варто бізнесу рекламуватися в TikTok",
-      metaTitle: "Реклама в TikTok для бізнесу: кому підходить і з чого почати",
+      metaTitle: "Реклама в TikTok для бізнесу: з чого почати",
       description:
         "Кому підходить реклама в TikTok, чим вона відрізняється від Instagram, що потрібно для запуску і як зрозуміти, чи окупається TikTok для вашого бізнесу.",
       summary:
@@ -1029,7 +1035,7 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
     },
     en: {
       title: "Should your business advertise on TikTok",
-      metaTitle: "TikTok ads for business: who they suit and how to start",
+      metaTitle: "TikTok ads for business: who they suit",
       description:
         "Who TikTok ads suit, how they differ from Instagram, what you need to launch, and how to tell whether TikTok pays off for your business.",
       summary:
@@ -1086,9 +1092,9 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
     relatedIndustries: ["education", "real-estate"],
     uk: {
       title: "Лендінг чи сайт: що потрібно бізнесу для реклами",
-      metaTitle: "Лендінг чи багатосторінковий сайт: що обрати для реклами і SEO",
+      metaTitle: "Лендінг чи сайт: що обрати для реклами і SEO",
       description:
-        "Чим лендінг відрізняється від багатосторінкового сайту, коли достатньо однієї сторінки, а коли потрібен повний сайт для реклами і SEO, і що має бути на сторінці, яка продає.",
+        "Чим лендінг відрізняється від багатосторінкового сайту, коли достатньо однієї сторінки, коли потрібен повний сайт і що має бути на сторінці, яка продає.",
       summary:
         "Лендінг — одна сторінка під одну пропозицію, і він добре працює для реклами конкретної послуги, акції чи набору. Багатосторінковий сайт потрібен, коли послуг багато і ви хочете отримувати клієнтів з пошуку Google: для SEO кожна послуга має мати окрему сторінку. Часто найкраще рішення — сайт зі сторінками послуг, кожна з яких працює як лендінг для реклами.",
       readingMinutes: 4,
@@ -1140,7 +1146,7 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
     },
     en: {
       title: "Landing page or website: what a business needs for advertising",
-      metaTitle: "Landing page or full website: what to choose for ads and SEO",
+      metaTitle: "Landing page or website: what to choose for ads",
       description:
         "How a landing page differs from a multi-page website, when one page is enough and when you need a full site for ads and SEO, and what a page that sells must include.",
       summary:
@@ -1201,7 +1207,7 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
     relatedIndustries: ["medical-clinics", "auto", "online-stores"],
     uk: {
       title: "Як налаштувати відстеження заявок і дзвінків з реклами",
-      metaTitle: "Відстеження конверсій у GA4 і Google Ads: заявки та дзвінки",
+      metaTitle: "Відстеження конверсій у GA4 і Google Ads",
       description:
         "Навіщо рахувати конверсії, які дії відстежувати, як зв'язати GA4, Google Ads і Meta, і як рахувати дзвінки, щоб бачити, яка реклама справді приводить клієнтів.",
       summary:
@@ -1258,7 +1264,7 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
     },
     en: {
       title: "How to track leads and calls from your ads",
-      metaTitle: "Conversion tracking in GA4 and Google Ads: leads and calls",
+      metaTitle: "Conversion tracking in GA4 and Google Ads",
       description:
         "Why track conversions, which actions to track, how to connect GA4, Google Ads and Meta, and how to count calls so you see which ads actually bring clients.",
       summary:
@@ -1322,7 +1328,7 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
     relatedIndustries: ["online-stores", "auto"],
     uk: {
       title: "Performance Max: коли він працює, а коли зливає бюджет",
-      metaTitle: "Performance Max у Google Ads: коли працює і як налаштувати",
+      metaTitle: "Performance Max у Google Ads: як налаштувати",
       description:
         "Що таке кампанії Performance Max у Google Ads, кому вони підходять, чому без даних про конверсії вони витрачають бюджет неефективно і як налаштувати їх правильно.",
       summary:
@@ -1383,7 +1389,7 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
     },
     en: {
       title: "Performance Max: when it works and when it burns budget",
-      metaTitle: "Performance Max in Google Ads: when it works and how to set it up",
+      metaTitle: "Performance Max in Google Ads: when it works",
       description:
         "What Performance Max campaigns in Google Ads are, who they suit, why they waste budget without conversion data, and how to set them up properly.",
       summary:

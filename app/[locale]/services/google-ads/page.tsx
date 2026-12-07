@@ -13,19 +13,19 @@ import Clients from "@/components/sections/Clients";
 import JsonLd from "@/components/seo/JsonLd";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
 import { googleAdsFaq } from "@/lib/serviceFaq";
-import { isLocale, localizedAlternates } from "@/lib/seo";
+import { isLocale, pageSeo } from "@/lib/seo";
 import { setRequestLocale } from "next-intl/server";
 
 const meta = {
   uk: {
-    title: "Реклама в Google в Ужгороді — Google Ads від 10 000 грн/міс",
+    title: "Реклама в Google Ужгород: від 10 000 грн/міс",
     description:
-      "Налаштування та ведення Google Ads для e-commerce і сервісного бізнесу. Від 10 000 грн/міс, перші заявки за 1–2 тижні, без обов'язкового контракту. Акаунт — на ваше ім'я.",
+      "Налаштування та ведення Google Ads для e-commerce і сервісного бізнесу. Від 10 000 грн/міс, перші заявки за 1–2 тижні, акаунт на ваше ім'я.",
   },
   en: {
     title: "Google Ads management from UAH 10,000/mo",
     description:
-      "Setup and management of Google Ads for e-commerce and service businesses. From UAH 10,000/mo, first leads in 1–2 weeks, no mandatory contract. The account stays in your name.",
+      "Google Ads setup and management for e-commerce and service businesses. From UAH 10,000/mo, first leads in 1–2 weeks, the account stays in your name.",
   },
 } as const;
 
@@ -40,7 +40,7 @@ export async function generateMetadata({
   return {
     title: meta[safeLocale].title,
     description: meta[safeLocale].description,
-    alternates: localizedAlternates(safeLocale, "/services/google-ads"),
+    ...pageSeo(safeLocale, "/services/google-ads"),
   };
 }
 

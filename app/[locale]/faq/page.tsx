@@ -5,7 +5,7 @@ import FAQ from "@/components/sections/FAQ";
 import Footer from "@/components/layout/Footer";
 import JsonLd from "@/components/seo/JsonLd";
 import { breadcrumbSchema, faqSchema } from "@/lib/schema";
-import { isLocale, localizedAlternates } from "@/lib/seo";
+import { isLocale, pageSeo } from "@/lib/seo";
 import PageTitle from "@/components/common/PageTitle";
 
 const meta = {
@@ -32,7 +32,7 @@ export async function generateMetadata({
   return {
     title: meta[safeLocale].title,
     description: meta[safeLocale].description,
-    alternates: localizedAlternates(safeLocale, "/faq"),
+    ...pageSeo(safeLocale, "/faq"),
   };
 }
 

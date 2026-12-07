@@ -3,7 +3,7 @@ import CookieSettingsButton from "@/components/analytics/CookieSettingsButton";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { CONTACT } from "@/lib/constants";
-import { isLocale, localizedAlternates, type Locale } from "@/lib/seo";
+import { isLocale, pageSeo, type Locale } from "@/lib/seo";
 import { setRequestLocale } from "next-intl/server";
 
 const content: Record<
@@ -152,7 +152,7 @@ export async function generateMetadata({
   return {
     title: content[safeLocale].title,
     description: content[safeLocale].description,
-    alternates: localizedAlternates(safeLocale, "/privacy"),
+    ...pageSeo(safeLocale, "/privacy"),
   };
 }
 

@@ -13,19 +13,19 @@ import Clients from "@/components/sections/Clients";
 import JsonLd from "@/components/seo/JsonLd";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
 import { smmFaq } from "@/lib/serviceFaq";
-import { isLocale, localizedAlternates } from "@/lib/seo";
+import { isLocale, pageSeo } from "@/lib/seo";
 import { setRequestLocale } from "next-intl/server";
 
 const meta = {
   uk: {
     title: "SMM: ведення соцмереж від 35 000 грн/міс",
     description:
-      "Комплексний SMM пакет: ведення Instagram, Facebook, Google Business + таргетована реклама Meta Ads. Копірайтер, дизайнер і контент-мейкер під ваш бізнес. Від 35 000 грн/міс.",
+      "SMM пакет: ведення Instagram, Facebook, Google Business і таргет Meta Ads. Копірайтер, дизайнер і контент-мейкер під ваш бізнес. Від 35 000 грн/міс.",
   },
   en: {
     title: "SMM: social media management from UAH 35,000/mo",
     description:
-      "Comprehensive SMM bundle: Instagram, Facebook, and Google Business management + targeted Meta Ads. Copywriter, designer, and content creator tailored to your business. From UAH 35,000/mo.",
+      "SMM bundle: Instagram, Facebook and Google Business management plus Meta Ads. Copywriter, designer and content creator for your business. From UAH 35,000/mo.",
   },
 } as const;
 
@@ -40,7 +40,7 @@ export async function generateMetadata({
   return {
     title: meta[safeLocale].title,
     description: meta[safeLocale].description,
-    alternates: localizedAlternates(safeLocale, "/services/smm"),
+    ...pageSeo(safeLocale, "/services/smm"),
   };
 }
 

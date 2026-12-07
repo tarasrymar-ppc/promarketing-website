@@ -153,13 +153,14 @@ export default function GAForm() {
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="flex flex-col gap-8" noValidate>
-                <input type="text" name="website" value={honeypot} onChange={(e) => setHoneypot(e.target.value)} tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
+                <input type="text" name="website" aria-label="Website" value={honeypot} onChange={(e) => setHoneypot(e.target.value)} tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
 
                 <div className="flex flex-col gap-1">
                   <label className="text-[10px] text-white/70 uppercase tracking-widest">{t.nameLabel}</label>
                   <input
                     type="text"
                     placeholder={t.namePlaceholder}
+                    aria-label={t.nameLabel} autoComplete="name"
                     value={name}
                     onChange={(e) => { setName(e.target.value); if (nameErr) setNameErr(validateName(e.target.value)); }}
                     className={nameErr ? inputError : inputNormal}
@@ -172,6 +173,7 @@ export default function GAForm() {
                   <input
                     type="tel"
                     placeholder="+380 00 000 00 00"
+                    aria-label={t.phoneLabel} autoComplete="tel"
                     value={phone}
                     onChange={(e) => { setPhone(e.target.value); if (phoneErr) setPhoneErr(validatePhone(e.target.value)); }}
                     className={phoneErr ? inputError : inputNormal}
@@ -186,6 +188,7 @@ export default function GAForm() {
                   <input
                     type="text"
                     placeholder={t.businessPlaceholder}
+                    aria-label={t.businessLabel} autoComplete="organization"
                     value={business}
                     onChange={(e) => setBusiness(e.target.value)}
                     className={inputNormal}

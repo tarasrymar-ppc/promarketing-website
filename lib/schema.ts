@@ -251,6 +251,51 @@ export function breadcrumbSchema(
   };
 }
 
+// Author of the blog articles: the agency's Google Ads specialist, as shown on
+// the Google Ads service page, with the public Google Skillshop certificate.
+export const AUTHOR = {
+  uk: { name: "Тарас Римар", jobTitle: "Спеціаліст з Google Ads, PRO Marketing#" },
+  en: { name: "Taras Rymar", jobTitle: "Google Ads specialist, PRO Marketing#" },
+} as const;
+const AUTHOR_CERT_URL =
+  "https://skillshop.credential.net/234c14e9-a1be-495f-b688-2c7765df7cdd#acc.q4wrikZ6";
+
+export function authorSchema(locale: Locale) {
+  return {
+    "@type": "Person",
+    "@id": `${SITE_URL}/#author-taras-rymar`,
+    name: AUTHOR[locale].name,
+    jobTitle: AUTHOR[locale].jobTitle,
+    url: localizedUrl(locale, "/services/google-ads"),
+    worksFor: { "@id": organizationId },
+    knowsAbout: ["Google Ads", "Meta Ads", "Digital marketing"],
+    hasCredential: {
+      "@type": "EducationalOccupationalCredential",
+      name: "Google Ads certification",
+      credentialCategory: "certificate",
+      recognizedBy: { "@type": "Organization", name: "Google" },
+      url: AUTHOR_CERT_URL,
+    },
+  };
+}
+
+// WebPage node for the home page, with the date its content was last reviewed.
+export function homePageSchema(locale: Locale, name: string, dateModified: string) {
+  const url = localizedUrl(locale);
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${url}#webpage`,
+    url,
+    name,
+    inLanguage: locale,
+    dateModified,
+    isPartOf: { "@id": websiteId },
+    about: { "@id": organizationId },
+    publisher: { "@id": organizationId },
+  };
+}
+
 // BlogPosting for articles. The agency is both author and publisher so the
 // article is tied to the same entity search and AI engines already know.
 export function articleSchema({
@@ -283,7 +328,7 @@ export function articleSchema({
     datePublished,
     dateModified: dateModified ?? datePublished,
     image: `${SITE_URL}${imagePath}`,
-    author: { "@id": organizationId },
+    author: authorSchema(locale),
     publisher: { "@id": organizationId },
     isPartOf: { "@id": websiteId },
   };

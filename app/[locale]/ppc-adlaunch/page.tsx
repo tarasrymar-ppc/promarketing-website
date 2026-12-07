@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
-import { isLocale, localizedAlternates, type Locale } from "@/lib/seo";
+import { isLocale, pageSeo, type Locale } from "@/lib/seo";
 import { setRequestLocale } from "next-intl/server";
 
 type Item = { title: string; desc: string };
@@ -215,7 +215,7 @@ export async function generateMetadata({
   return {
     title: page.metaTitle,
     description: page.metaDescription,
-    alternates: localizedAlternates(safeLocale, "/ppc-adlaunch"),
+    ...pageSeo(safeLocale, "/ppc-adlaunch"),
     robots: "noindex, follow",
   };
 }
